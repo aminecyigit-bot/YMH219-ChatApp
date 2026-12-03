@@ -23,6 +23,18 @@ Bu proje, TCP/IP protokolü üzerinden birden fazla istemci örneğinin bir sunu
 
 ---
 
+## 3. Ekran Görüntüleri
+
+### Sunucu (Server) ve İstemci (Client) Bağlantı ve Mesajlaşma Akışı
+![Sunucu ve İstemci Bağlantısı 1](screenshots/YMH219-ChatAppscreenshotsserver_and_clients1.png)
+
+![Sunucu ve İstemci Mesajlaşma 2](screenshots/YMH219-ChatAppscreenshotsserver_and_clients2.png)
+
+### Mesaj Geçmişi ve Hata Yönetimi Bildirimleri
+![Hata Yönetimi ve Geçmiş 1](screenshots/YMH219-ChatAppscreenshotserror_and_history1.png)
+
+![Hata Yönetimi ve Geçmiş 2](screenshots/YMH219-ChatAppscreenshotserror_and_history2.png)
+
 ## 4. Kurulum ve Çalıştırma Adımları
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
